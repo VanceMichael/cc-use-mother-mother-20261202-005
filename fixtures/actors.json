@@ -1,0 +1,12 @@
+{
+  "actors": [
+    {"id": "demo-alder", "role": "developer", "organization": "alder", "token": "demo-alder"},
+    {"id": "demo-hazel", "role": "developer", "organization": "hazel", "token": "demo-hazel"},
+    {"id": "demo-review", "role": "reviewer", "token": "demo-review"},
+    {"id": "demo-plan", "role": "planner", "token": "demo-plan"},
+    {"id": "demo-quote", "role": "offer", "token": "demo-quote"},
+    {"id": "demo-engineering", "role": "engineer", "token": "demo-engineering"},
+    {"id": "demo-accounts", "role": "finance", "token": "demo-accounts"},
+    {"id": "demo-handover", "role": "commissioner", "token": "demo-handover"}
+  ]
+}

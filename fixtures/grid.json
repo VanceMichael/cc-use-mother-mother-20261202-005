@@ -1,0 +1,16 @@
+{
+  "assumption": "合成径向配电网。进口和出口独立、全天固定接入容量，高峰和非高峰分别核算。",
+  "assets": [
+    {"id":"station-birch","kind":"station","parentId":null,"name":"桦岭站","limits":{"peak":{"importKw":120,"exportKw":105},"offPeak":{"importKw":140,"exportKw":145}}},
+    {"id":"line-main","kind":"line","parentId":"station-birch","name":"桦岭公共线路","limits":{"peak":{"importKw":100,"exportKw":100},"offPeak":{"importKw":110,"exportKw":125}}},
+    {"id":"feeder-east","kind":"feeder","parentId":"line-main","name":"东馈线","limits":{"peak":{"importKw":80,"exportKw":90},"offPeak":{"importKw":85,"exportKw":100}}},
+    {"id":"feeder-west","kind":"feeder","parentId":"line-main","name":"西馈线","limits":{"peak":{"importKw":80,"exportKw":80},"offPeak":{"importKw":85,"exportKw":85}}}
+  ],
+  "existing": [
+    {"id":"existing-orchard","feederId":"feeder-east","startsOn":"2020-01-01","endsOn":null,"demand":{"importKw":25,"exportKw":25}}
+  ],
+  "works": [
+    {"id":"station-protection","assetId":"station-birch","name":"桦岭站保护改造","daysAfterStart":5,"prerequisites":[],"extra":{"peak":{"importKw":20,"exportKw":20},"offPeak":{"importKw":20,"exportKw":20}},"budgetPence":35000},
+    {"id":"line-rebuild","assetId":"line-main","name":"公共线路改造","daysAfterStart":3,"prerequisites":["station-protection"],"extra":{"peak":{"importKw":35,"exportKw":35},"offPeak":{"importKw":35,"exportKw":35}},"budgetPence":125000}
+  ]
+}
